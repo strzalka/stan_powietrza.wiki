@@ -1,15 +1,20 @@
 Welcome to the stan_powietrza wiki!
 
 Rozdzielczość: 641x384 (stała)
+
 Kolory:
-
-
      brak pomiaru: #B6CBD5   JAKOŚĆ POWIETRZA                 ZALECENIA (skrócone)
+
 0-1  bardzo dobry: #00B050   Bardzo dobra                     Warunki idealne do aktywności na zewnątrz 
+
 1-3  dobry:        #00E400   Dobra                            Warunki bardzo dobre do aktywności na zewnątrz. Minimalne zagrożenie dla osób narażonych na ryzyko. 
+
 3-5  umiarkowany:  #FFFF00   Akceptowalna                     Warunki dobre do aktywności na zewnątrz. Zanieczyszczenie powietrza może stanowić zagrożenie dla osób narażonych na ryzyko.  
+
 5-7  dostateczny:  #FF7E00   Średnia                          Zanieczyszczenie stanowi zagrożenie dla osób narażonych na ryzyko. Należy ograniczyć spędzanie czasu na zewnątrz.
+
 7-10 zły:          #FF0000   Zła                              Osoby narażone na ryzyko powinny unikać przebywania na zewnątrz, pozostała populacja powinna je ograniczyć. Niezalecane są aktywności na zewnątrz. 
+
 >10  bardzo zły:   #7E0023   Niebezpiecznie zła               Należy ograniczyć przebywanie na zewnątrz do minimum. Wszelkie aktywności na zewnątrz są odradzane. 
 
 tło:               #8AA0AE
